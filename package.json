@@ -1,0 +1,29 @@
+{
+  "name": "data-model-crossover",
+  "version": "1.0.0",
+  "description": "Benchmark embedded, referenced, and normalized product-review data models under read and fan-out rename workloads.",
+  "main": "dist/index.js",
+  "scripts": {
+    "seed": "tsx src/index.ts seed",
+    "benchmark": "tsx src/index.ts benchmark",
+    "scan": "tsx src/index.ts scan",
+    "serve": "tsx src/index.ts serve",
+    "all": "tsx src/index.ts all",
+    "build": "tsc"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^6.18.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.19.4",
+    "@types/pg": "^8.15.4",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
